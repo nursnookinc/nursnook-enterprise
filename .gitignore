@@ -1,0 +1,117 @@
+# Nursnook Enterprise .gitignore
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Node.js (if any future development)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if any future development)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# Sensitive Configuration Files
+config.ini
+config.json
+secrets.json
+credentials.json
+private.key
+*.pem
+*.p12
+*.pfx
+
+# Documentation Drafts
+draft-*
+*-draft.md
+*_draft.md
+
+# Generated Files
+*.generated.*
+.cache/
+dist/
+build/
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Notes and Scratch Files
+notes.md
+scratch.md
+TODO.md
+TEMP*
+
+# Microsoft Office
+*.tmp
+*.msi
+
+# Adobe Files
+*.ai
+*.psd
+
+# Large Media Files (consider Git LFS for these)
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.mp3
+*.wav
+
+# Keep these files (important for IP protection)
+!nursnook-IP/
+!nursnook-products/
+!DIRECTORY_TREE.md
+!README.md
+!*.md
