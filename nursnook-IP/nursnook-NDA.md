@@ -301,6 +301,10 @@
 293: 
 294: ---
 295: 
-296: **This Agreement constitutes a binding legal obligation. Do not sign if you do not understand or agree to any provision. Consult with legal counsel before signing.**
-297: 
-298: **Step Wide. The place is yours.**
+298: **This Agreement constitutes a binding legal obligation. Do not sign if you do not understand or agree to any provision. Consult with legal counsel before signing.**
+299: 
+300: ---
+301: 
+302: **Document Control No: NN-IP-2025-001 | Category: IP | Date: 2025-01-06 | Author: Israele D. Bonsignore | Revised: 2025-01-06 | Status: CONTROLLED | Version: 1.0**
+303: 
+304: **Step Wide. The place is yours.**
