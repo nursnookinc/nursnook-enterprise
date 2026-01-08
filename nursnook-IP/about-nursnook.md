@@ -1,10 +1,10 @@
 # Nursnook Elevator Speech
 
 ## 30-Second Version
-Nursnook is the premier global community platform designed exclusively for nurses to connect, share, and grow both online and offline. We bring together nursing professionals through innovative local meetups called Nookups, digital content sharing through Nookles, and meaningful social engagement with Nookies—all while building supportive local chapters led by our esteemed Nightingale ambassadors. Step wide into a world where nursing excellence meets community purpose.
+Nursnook is the premier global community platform designed exclusively for nurses to connect, share, and grow both online and offline. We bring together nursing professionals through innovative local meetups called Nookups, digital content sharing through Nookles, and meaningful social engagement with Nookies—all while building supportive local chapters called "Nookchaps" led by our esteemed Nightingale ambassadors. "Step wide" into a world where nursing excellence meets community purpose.
 
 ## 15-Second Version
-Nursnook connects nurses worldwide through local meetups and digital community, creating spaces where healthcare professionals can share knowledge, find support, and build lasting professional relationships. The place is yours.
+Nursnook connects nurses worldwide through local meetups and digital community, creating spaces where healthcare professionals can share knowledge, find support, and build lasting professional relationships. "The place is yours."
 
 ## 5-Second Version
 We connect nurses globally through local community and digital innovation.
@@ -39,7 +39,7 @@ Nursnook transforms the nursing profession by creating the world's first purpose
 ### Unique Value
 - Online-to-offline as core product design, not afterthought
 - Professional vetting ensures quality and trust
-- Geographic expansion through certified local leadership
+- Geographic expansion through certified local Nightingale leadership
 - Purpose-built terminology creates strong brand identity
 - Integration of career development with social connection
 
@@ -51,4 +51,4 @@ Nursnook transforms the nursing profession by creating the world's first purpose
 
 ---
 
-**Step wide. The place is yours.**
+**Step wide. (TM) The place is yours(SM).**

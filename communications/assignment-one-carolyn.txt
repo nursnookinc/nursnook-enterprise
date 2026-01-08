@@ -1,0 +1,40 @@
+Document Control No: NN-COMM-2026-009 | Category: COMM | Date: 2026-01-08 | Author: Israele D. Bonsignore | Revised: 2026-01-08 | Status: CONTROLLED | Version: 1.0 | ISO 9001:2015 Clause 7.5.1
+
+Subject: Assignment One: Customer Value Proposition (Nursnook)
+
+Dear Carolyn,
+
+Thank you — I agree it’s helpful to strip the idea down to the customer’s point of view.
+
+(As one of my early writing mentors, Dr. Frank Rashid, used to say: “You really don’t know what you think until you write.”)
+
+## Customer Value Proposition (one-liners)
+
+- My company: Nursnook
+- Provides: a nurse-only online-to-offline community and premium experiences (connection + events)
+- To: working nurses (starting with burned-out, socially isolated nurses)
+- So they can: reliably decompress, reconnect with people who understand, and feel restored/recognized
+- What makes us special is: we productize online-to-offline nurse community + premium hospitality/entertainment as a repeatable “escape engine” (not just content or networking)
+
+## Jobs To Be Done (JTBD) — compact
+
+- Job (functional): find a trusted nurse community and real-life meetups that fit a nurse schedule
+- Job (emotional): feel seen, safe, and proud of being a nurse (instead of depleted/alone)
+- Job (social): belong to a respected in-group and maintain a healthy identity outside of work
+
+- Pains: isolation after shifts; burnout; nobody “gets it”; limited time/energy; cynicism; loss of joy
+- Gains: authentic connection; laughter/escape; local friends; memorable experiences; renewed energy; belonging
+
+## Short user story (customer POV)
+
+After a 12-hour shift, a nurse opens Nursnook, connects with nearby nurses who understand their reality, and joins a Nightingale-led Nookup; over time, those online connections become reliable offline friendships and premium Nook experiences that restore energy and reduce isolation.
+
+For deeper supporting detail (market framing, pricing logic, and the broader value model), please refer to the email with the subject line "Nursnook Value Proposition: The Business of Strategic Amusement", sent on Wednesday January 7, 2026.
+
+Last, I'm not at all averse to talking live. I think at some point we should do that, and the reflex towards doing so will probably organically a some point. For now, please feel free to continue as we are. I'm okay with that. 
+
+Best regards,
+
+Israele D. Bonsignore
+Founder, Nursnook, Inc.
+(313) 500-1675 (mobile voice, voicemail, text)
